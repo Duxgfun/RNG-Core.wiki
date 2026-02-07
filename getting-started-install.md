@@ -1,4 +1,4 @@
-# install
+# Cài đặt
 
 1) Thả `RNG-Core.jar` vào `plugins/`  
 2) Restart server  
