@@ -1,4 +1,4 @@
-# Particles (multi entries)
+# Particles
 
 Một aura có thể có nhiều layer particle, đánh số theo key.
 
@@ -40,4 +40,4 @@ particles:
 * `shape`: kiểu shape
 * `shape_params`: tham số cho shape
 
-> `x` và `z` trong `shape_params` là offset và có thể dùng cho mọi shape (nếu bản build đã hỗ trợ).
+> `x` và `z` trong `shape_params` là offset và có thể dùng cho mọi shape.
