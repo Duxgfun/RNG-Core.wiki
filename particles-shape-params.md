@@ -108,5 +108,3 @@
 - `rotate_z`
 - `x`
 - `z`
-
-> Nếu một param không có tác dụng trong bản của bạn, nghĩa là shape đó đang dùng bộ param khác.
