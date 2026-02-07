@@ -12,8 +12,8 @@
 - [[Lore placeholders|aura/lore-placeholders]]
 
 ### Particles & Shapes
-- [[Particles (multi entries)|particles/particles]]
-- [[Shape hệ thống|particles/shapes]]
+- [[Particles|particles/particles]]
+- [[Shape|particles/shapes]]
 - [[Shape params|particles/shape-params]]
 - [[Ví dụ aura|particles/examples]]
 
