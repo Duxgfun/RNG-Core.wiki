@@ -16,4 +16,4 @@ Wiki này hướng dẫn bạn dùng RNG-Core từ cơ bản đến nâng cao:
 Bắt đầu nhanh:
 - [[Cài đặt|getting-started/install]]
 - [[Cấu trúc aura cơ bản|aura/basic-structure]]
-- [[Particles (multi entries)|particles/particles]]
+- [[Particles|particles/particles]]
