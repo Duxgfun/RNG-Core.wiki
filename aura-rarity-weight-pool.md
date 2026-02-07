@@ -1,24 +1,13 @@
-# Cấu trúc aura cơ bản
+# Rarity / Weight / Pool
 
-`plugins/RNG-Core/auras/<id>.yml`
+## `rarity.n`
+- Dùng để hiển thị độ hiếm kiểu: `1/{rarity_n}`
+- Ví dụ: `n: 100000` → hiển thị “1/100000”
 
-Ví dụ:
+## `weight`
+- Tham số dùng cho hệ roll (tùy engine)
+- Bạn có thể dùng `weight` để cân bằng xác suất trong cùng pool
 
-```yml
-id: angel #viết thường, không dấu, không space
-display-name: "&#fffb94&lAngel"
-
-rarity:
-  n: 100000
-
-weight: 10
-pool: "default"
-
-icon:
-  material: PLAYER_HEAD
-  lore:
-    - ""
-    - "Độ hiếm: 1/{rarity_n}"
-    - ""
-    - "&aClick để {action}"
-```
+## `pool`
+- Chia aura theo nhóm (vd: `default`, `event`, `limited`, `vip`)
+- Khi roll theo pool, chỉ aura thuộc pool đó được xét
