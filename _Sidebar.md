@@ -21,6 +21,3 @@
 - [[Conditions|advanced/conditions]]
 - [[Commands & Actions|advanced/commands-actions]]
 - [[Attributes khi equip|advanced/attributes]]
-
-### Troubleshooting
-- [[Lỗi thường gặp|troubleshooting/common-issues]]
