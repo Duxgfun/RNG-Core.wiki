@@ -9,7 +9,7 @@
 
 ## `point`
 - `x`
-- 'z'
+- `z`
 
 ## `circle` / `ring`
 - `radius`
@@ -18,7 +18,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `sphere`
 - `radius`
@@ -27,7 +27,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `helix`
 - `radius`
@@ -37,7 +37,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `line`
 - `length`
@@ -46,7 +46,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `square`
 - `size` (hoặc `width`)
@@ -55,7 +55,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `box`
 - `width`
@@ -66,7 +66,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `summon_circle`
 - `radius`
@@ -87,7 +87,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `tail`
 - `length`
@@ -97,7 +97,7 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 ## `item`
 - `material`
@@ -107,6 +107,6 @@
 - `rotate_y`
 - `rotate_z`
 - `x`
-- 'z'
+- `z`
 
 > Nếu một param không có tác dụng trong bản của bạn, nghĩa là shape đó đang dùng bộ param khác.
